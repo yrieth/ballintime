@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://synloykv6jss"
+path="res://.godot/imported/Portal Radio Tune_320k.mp3-2d1718d6d34bdbaf48e79ec7787b5ee4.mp3str"
+
+[deps]
+
+source_file="res://Portal Radio Tune_320k.mp3"
+dest_files=["res://.godot/imported/Portal Radio Tune_320k.mp3-2d1718d6d34bdbaf48e79ec7787b5ee4.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
